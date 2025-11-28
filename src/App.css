@@ -1,0 +1,72 @@
+body {
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  height: 100vh;
+  margin: 0;
+  font-family: Arial;
+}
+
+.box {
+  padding: 20px;
+  background-color: white;
+  width: 450px;
+  margin: 40px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+.controls {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.controls select,
+.controls button {
+  padding: 10px 15px;
+  margin-right: 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.controls select {
+  background-color: #ffe3a3;
+}
+
+.controls button {
+  background-color: #a3c4f3;
+}
+
+.controls button:hover {
+  background-color: #82b1f0;
+}
+
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.tbl th,
+.tbl td {
+  border: 1px solid #888;
+  padding: 10px;
+  text-align: center;
+}
+
+.tbl th {
+  background-color: #ffd6a5;
+}
+
+.tbl tr:nth-child(even) {
+  background-color: #f7f7f7;
+}
+
+.tbl tr:nth-child(odd) {
+  background-color: #fff;
+}
